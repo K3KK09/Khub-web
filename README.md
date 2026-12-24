@@ -14,12 +14,13 @@ Libreria, statistiche, instant replay e controller in un'app veloce, elegante e 
 [![Python](https://img.shields.io/badge/Python-3.9+-c026ff?style=for-the-badge&labelColor=0a0a0a&logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![Stars](https://img.shields.io/github/stars/K3KK09/Khub-web?style=for-the-badge&color=ff2d95&labelColor=0a0a0a)](https://github.com/K3KK09/Khub-web/stargazers)
 
-[**Scarica**](https://github.com/K3KK09/Khub-web/releases) · **Funzioni** · **Installazione** · **FAQ**
-
 <br/>
 
-<img src="assets/screenshots/hero.png" alt="Khub - libreria giochi" width="92%" />
-</div>
+[![Scarica](https://img.shields.io/badge/%E2%AC%87%20Scarica%20ultima%20versione-ff2d95?style=for-the-badge&labelColor=0a0a0a)](https://github.com/K3KK09/Khub-web/releases)<br/>
+
+**Funzioni** · **Installazione** · **FAQ**
+
+<br/>
 
 <br/>
 
@@ -148,75 +149,31 @@ Colori, sfondi, temi e lingua (Italiano / English).
 
 ## Installazione
 
-### Requisiti
-
-**Windows 10 / 11**  
-Nessun altro programma da installare: **Python non serve**
-
-### Come si scarica e si avvia
-
-**1.** Vai nella sezione [**Releases**](https://github.com/K3KK09/Khub-web/releases) di questo repository.  
-**2.** Scarica il file *`Khub.exe`* dell'ultima versione.  
-**3.** Fai doppio clic su `Khub.exe`: Khub si apre subito.
-
-> Alla prima apertura parte un **tutorial guidato** che ti mostra tutte le funzioni.
-
-<details>
-<summary><b>Windows mostra «Windows ha protetto il PC»</b></summary>
-<br/>
-È un avviso normale per i programmi nuovi o non firmati. Clicca su <b>Ulteriori informazioni → Esegui comunque</b>.
-</details>
-
-<br/>
-
-## Dove vengono salvati i dati
-
-Libreria, statistiche e impostazioni sono salvate in una cartella fissa sul tuo PC (file `game_hub_data.json`), quindi **non perdi nulla** anche se sposti o aggiorni `Khub.exe`.
-
-<br/>
-
-## Domande frequenti
-
-<details>
-<summary><b>Il programma non si apre</b></summary>
-<br/>
-Prova a scaricare di nuovo <code>Khub.exe</code> dalle Releases e a eseguirlo da una cartella normale (per esempio Documenti), non da dentro un file ZIP.
-</details>
-
-<details>
-<summary><b>L'Instant Replay non funziona</b></summary>
-<br/>
-Serve <b>ffmpeg</b>: Khub ti guida nell'installazione dalle Impostazioni.
-</details>
-
-<details>
-<summary><b>Su Discord non compare nulla</b></summary>
-<br/>
-Attiva «Condividi la mia attività» nelle impostazioni di Discord e in Khub.
-</details>
-
-<details>
-<summary><b>Come si aggiorna?</b></summary>
-<br/>
-Khub controlla da solo se è disponibile una nuova versione nelle Releases di GitHub e può aggiornarsi.
-</details>
-
-<br/>
-
-## Contribuire
-
-Hai un'idea o hai trovato un bug? Apri una [**Issue**](https://github.com/K3KK09/Khub-web/issues): ogni segnalazione è benvenuta.
-
-## Licenza
-
-Distribuito con licenza **MIT**.
-
-<br/>
-
 <div align="center">
 
-**Fatto con amore da [K3KK09](https://github.com/K3KK09)**
+### Requisiti
 
-Se Khub ti piace, lascia una stella al progetto!
+| | |
+|:--|:--|
+| **Sistema operativo** | Windows 10 / 11 |
+| **Dipendenze** | Nessuna (Python non richiesto) |
+| **Dimensione** | ~50 MB |
+
+### Download e avvio
+
+| Passo | Azione |
+|:-----:|:-------|
+| **1** | Vai su [**Releases**](https://github.com/K3KK09/Khub-web/releases) |
+| **2** | Scarica `Khub.exe` |
+| **3** | Esegui il file con un doppio clic |
+
+Alla prima apertura viene avviato un **tutorial guidato**.
 
 </div>
+
+<details>
+<summary><b>Avviso di Windows SmartScreen</b></summary>
+<br/>
+Se appare il messaggio <i>«Windows ha protetto il PC»</i> è normale: si tratta di un avviso standard per i software non firmati.<br/><br/>
+Clicca su <b>Ulteriori informazioni</b> → <b>Esegui comunque</b>.
+</details>
